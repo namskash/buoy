@@ -88,6 +88,12 @@ You can hand-type `- [ ] something new` with no metadata — the parser tolerate
 
 The UI shows all keybindings and is self-explanatory. Read the README if you're bored.
 
+Add and Edit share a Vim-like keyboard workflow: `Esc` leaves text entry, `j/k`
+select a field, `i` edits text, and `h/l` or `0–4` set the previewed priority.
+`Enter` adds or saves; a second `Esc` closes without saving. Delete dialogs use
+`d` to confirm and `Esc` to cancel. See the [keyboard workflow](docs/notes/11-keyboard-ux-patterns.md)
+for the full shortcuts and focus behavior.
+
 |                     Daydream (light)                     |                     Nightswim (dark)                     |
 | :------------------------------------------------------: | :------------------------------------------------------: |
 | ![Buoy with todos, light](media/buoy-example_light.png)  | ![Buoy with todos, dark](media/buoy-example_dark.png)    |

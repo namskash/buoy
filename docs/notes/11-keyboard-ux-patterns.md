@@ -17,10 +17,12 @@ ignored while editing text, using modifier keys, or composing text with an IME.
 The picker labels the first 26 visible todos. Numbered section markers indicate
 jump targets; `h` / `l` also reach sections beyond the first nine.
 
-## Add todo
+## Add and Edit todo
 
-The dialog opens in **insert mode**, focused on Title. Press `Esc` to enter
-**normal mode**; press it again to close. Closing keeps the draft.
+Both dialogs open in **insert mode**, focused on Title. Press `Esc` to enter
+**normal mode**; press it again to close without saving. Add keeps its draft
+when closed. Edit opens with the selected todo's existing values and discards
+unsaved changes when closed; reopening starts in insert mode again.
 
 | Key | Normal-mode action |
 | --- | --- |
@@ -28,11 +30,14 @@ The dialog opens in **insert mode**, focused on Title. Press `Esc` to enter
 | `i` | Focus the previewed text field and enter insert mode |
 | `h` / `l` | Adjust the previewed priority (P0 is most urgent) |
 | `0`–`4` | Set the previewed priority directly |
-| `Enter` | Submit the todo |
+| `Enter` | Add the new todo or save changes to the existing todo |
 
 The current mode and preview are shown in the dialog. In insert mode, Enter
-also submits the todo, including from Description. Tab and Shift+Tab remain available
-for ordinary focus navigation; clicking a text field enters insert mode. Draft
+also submits the todo, including from Description. Tab and Shift+Tab navigate
+within the dialog; clicking a text field enters insert mode. On buttons, Enter
+retains its native action (including Cancel). With Priority previewed, left/right
+arrows also adjust its value; on the priority focus proxy, up/down arrows preview
+Title/Description. Edit returns focus to its opener when it is still present. Draft
 line breaks are converted to spaces on submit because the Markdown storage
 format keeps each task on one line.
 
